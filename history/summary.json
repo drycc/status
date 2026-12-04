@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 1478,
-    "timeDay": 1182,
-    "timeWeek": 1481,
+    "time": 1479,
+    "timeDay": 1395,
+    "timeWeek": 1526,
     "timeMonth": 1608,
-    "timeYear": 1478,
+    "timeYear": 1479,
     "dailyMinutesDown": {}
   },
   {
@@ -23,19 +23,20 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.drycc.cc.ico",
     "slug": "drycc-website",
     "status": "down",
-    "uptime": "99.74%",
-    "uptimeDay": "47.44%",
-    "uptimeWeek": "92.49%",
-    "uptimeMonth": "98.27%",
-    "uptimeYear": "99.74%",
+    "uptime": "99.48%",
+    "uptimeDay": "0.00%",
+    "uptimeWeek": "84.63%",
+    "uptimeMonth": "96.46%",
+    "uptimeYear": "99.48%",
     "time": 445,
     "timeDay": 0,
-    "timeWeek": 426,
-    "timeMonth": 416,
+    "timeWeek": 437,
+    "timeMonth": 419,
     "timeYear": 445,
     "dailyMinutesDown": {
       "2026-07-18": 44,
-      "2026-12-03": 757
+      "2026-12-04": 724,
+      "2026-12-03": 826
     }
   },
   {
@@ -50,9 +51,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 925,
-    "timeDay": 631,
-    "timeWeek": 816,
-    "timeMonth": 835,
+    "timeDay": 747,
+    "timeWeek": 846,
+    "timeMonth": 834,
     "timeYear": 925,
     "dailyMinutesDown": {}
   },
@@ -67,11 +68,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 1195,
-    "timeDay": 954,
-    "timeWeek": 1062,
-    "timeMonth": 1159,
-    "timeYear": 1195,
+    "time": 1196,
+    "timeDay": 1212,
+    "timeWeek": 1150,
+    "timeMonth": 1162,
+    "timeYear": 1196,
     "dailyMinutesDown": {}
   }
 ]

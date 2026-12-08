@@ -7,10 +7,6 @@ i18n:
 user-agent: drycc
 
 sites:
-  - name: Drycc Community
-    url: https://community.drycc.cc
-    maxResponseTime: 5000
-
   - name: Drycc Website
     url: https://www.drycc.cc
     maxResponseTime: 5000

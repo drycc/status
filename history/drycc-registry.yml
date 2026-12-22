@@ -1,7 +1,7 @@
 url: https://registry.drycc.cc/v2/
-status: down
-code: 404
-responseTime: 652
-lastUpdated: 2026-12-22T08:43:30.329Z
+status: up
+code: 401
+responseTime: 1435
+lastUpdated: 2026-12-22T16:09:22.391Z
 startTime: 2026-05-06T06:06:45.778Z
 generator: Upptime <https://github.com/upptime/upptime>

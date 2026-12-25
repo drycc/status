@@ -4,16 +4,16 @@
     "url": "https://www.drycc.cc",
     "icon": "https://icons.duckduckgo.com/ip3/www.drycc.cc.ico",
     "slug": "drycc-website",
-    "status": "up",
-    "uptime": "97.27%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "status": "down",
+    "uptime": "97.28%",
+    "uptimeDay": "99.94%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "79.23%",
-    "uptimeYear": "97.27%",
+    "uptimeYear": "97.28%",
     "time": 452,
     "timeDay": 1164,
     "timeWeek": 519,
-    "timeMonth": 526,
+    "timeMonth": 532,
     "timeYear": 452,
     "dailyMinutesDown": {
       "2026-07-18": 44,
@@ -23,7 +23,8 @@
       "2026-12-06": 1440,
       "2026-12-05": 1440,
       "2026-12-04": 1440,
-      "2026-12-03": 826
+      "2026-12-03": 826,
+      "2026-12-25": 1
     }
   },
   {
@@ -31,19 +32,20 @@
     "url": "https://registry.drycc.cc/v2/",
     "icon": "https://icons.duckduckgo.com/ip3/registry.drycc.cc.ico",
     "slug": "drycc-registry",
-    "status": "up",
+    "status": "down",
     "uptime": "99.87%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "95.58%",
+    "uptimeDay": "99.97%",
+    "uptimeWeek": "95.57%",
     "uptimeMonth": "98.98%",
     "uptimeYear": "99.87%",
     "time": 919,
     "timeDay": 1057,
     "timeWeek": 985,
-    "timeMonth": 840,
+    "timeMonth": 844,
     "timeYear": 919,
     "dailyMinutesDown": {
-      "2026-12-22": 446
+      "2026-12-22": 446,
+      "2026-12-25": 0
     }
   },
   {
@@ -51,17 +53,19 @@
     "url": "https://woodpecker.drycc.cc",
     "icon": "https://icons.duckduckgo.com/ip3/woodpecker.drycc.cc.ico",
     "slug": "drycc-woodpecker",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 1191,
     "timeDay": 906,
     "timeWeek": 1136,
-    "timeMonth": 1118,
+    "timeMonth": 1124,
     "timeYear": 1191,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-25": 0
+    }
   }
 ]

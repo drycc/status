@@ -2,28 +2,28 @@
 owner: drycc
 repo: status
 i18n:
-  footer: Powered by [Drycc](https://www.drycc.cc)
+  footer: Powered by [Drycc](https://www.drycc.dev)
 
 user-agent: drycc
 
 sites:
   - name: Drycc Website
-    url: https://www.drycc.cc
+    url: https://www.drycc.dev
     maxResponseTime: 5000
 
   - name: Drycc Registry
-    url: https://registry.drycc.cc/v2/
+    url: https://registry.drycc.dev/v2/
     maxResponseTime: 5000
     expectedStatusCodes:
       - 200
       - 401
 
   - name: Drycc Woodpecker
-    url: https://woodpecker.drycc.cc
+    url: https://woodpecker.drycc.dev
     maxResponseTime: 5000
 
 status-website:
-  cname: status.drycc.cc
+  cname: status.drycc.dev
   name: Drycc Status
   theme: light
   introTitle: "Drycc Service Status"

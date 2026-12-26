@@ -9,6 +9,6 @@
 
 ## Project
 
-The open-source uptime monitor and status page for drycc.cc, powered by
+The open-source uptime monitor and status page for drycc.dev, powered by
 Upptime. Issues serve as incident reports, Actions as uptime monitors, and
 Pages hosts the status page.

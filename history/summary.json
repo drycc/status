@@ -1,8 +1,8 @@
 [
   {
     "name": "Drycc Website",
-    "url": "https://www.drycc.cc",
-    "icon": "https://icons.duckduckgo.com/ip3/www.drycc.cc.ico",
+    "url": "https://www.drycc.dev",
+    "icon": "https://icons.duckduckgo.com/ip3/www.drycc.dev.ico",
     "slug": "drycc-website",
     "status": "down",
     "uptime": "97.00%",
@@ -30,8 +30,8 @@
   },
   {
     "name": "Drycc Registry",
-    "url": "https://registry.drycc.cc/v2/",
-    "icon": "https://icons.duckduckgo.com/ip3/registry.drycc.cc.ico",
+    "url": "https://registry.drycc.dev/v2/",
+    "icon": "https://icons.duckduckgo.com/ip3/registry.drycc.dev.ico",
     "slug": "drycc-registry",
     "status": "down",
     "uptime": "99.58%",
@@ -52,8 +52,8 @@
   },
   {
     "name": "Drycc Woodpecker",
-    "url": "https://woodpecker.drycc.cc",
-    "icon": "https://icons.duckduckgo.com/ip3/woodpecker.drycc.cc.ico",
+    "url": "https://woodpecker.drycc.dev",
+    "icon": "https://icons.duckduckgo.com/ip3/woodpecker.drycc.dev.ico",
     "slug": "drycc-woodpecker",
     "status": "down",
     "uptime": "99.71%",
